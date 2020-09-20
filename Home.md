@@ -11,4 +11,4 @@ http://localhost:8080/api/auth
 
 - [[POST] Logout](https://github.com/CapstoneDesign-HelloNL/start_server/wiki/%5BPOST%5D-Logout)
 
-- [[POST] reissue AccessToken](https://github.com/CapstoneDesign-HelloNL/start_server/wiki/%5BPOST%5D-reissue-AccessToken)
+- [[POST] reissue AccessToken](https://github.com/CapstoneDesign-HelloNL/start_server/wiki/%5BPOST%5D-reissue-Access-Token)
