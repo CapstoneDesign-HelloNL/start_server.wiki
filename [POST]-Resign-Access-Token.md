@@ -64,6 +64,14 @@
 }
 ```
 
+- __401  Unauthorized(Expired Token, Invalid Token)__
+```json
+{
+    "status": 401,
+     "msg": "Token is Invalid or Expired!",
+}
+```
+
 - __502 DB Error(Bad Gateway)__
 ```json
 {
