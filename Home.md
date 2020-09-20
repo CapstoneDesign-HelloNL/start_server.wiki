@@ -5,7 +5,7 @@ This page is API documentation for AREACT_auth_server
 http://localhost:8080/api/auth
 
 ## API Specification
-- [[POST] Signup](https://github.com/CapstoneDesign-HelloNL/start_server/wiki/%5BPOST%5D-Signup)
+- [`POST` Signup](https://github.com/CapstoneDesign-HelloNL/start_server/wiki/%5BPOST%5D-Signup)
 
 - [[POST] Signin](https://github.com/CapstoneDesign-HelloNL/start_server/wiki/%5BPOST%5D-Signin)
 
