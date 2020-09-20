@@ -19,7 +19,7 @@
 
 ## Response Body
 
-- 200 OK
+- __200 OK__
 ```json
 {
     "status": 200,
@@ -27,7 +27,7 @@
 }
 ```
 
-- 500 Internal Server Error
+- __500 Internal Server Error__
 ```json
 {
     "status": 500,
@@ -35,7 +35,7 @@
 }
 ```
 
-- 400 Bad Request
+- __400 Bad Request__
 ```json
 {
     "status": 400,
@@ -43,7 +43,7 @@
 }
 ```
 
-- 502 DB Error(Bad Gateway)
+- __502 DB Error(Bad Gateway)__
 ```json
 {
     "status": 502,
