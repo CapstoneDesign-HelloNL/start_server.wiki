@@ -4,6 +4,10 @@
 |:---:|:---:|:---:|
 |POST | /signup | Add new user account
 
+## Request Header
+```
+application/json
+```
 
 ## Request Body
 ```json
